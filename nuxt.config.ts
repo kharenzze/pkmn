@@ -3,6 +3,9 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
 
+  modules: ['@nuxt/ui', 'nitro-cloudflare-dev'],
+  css: ['~/assets/css/main.css'],
+
   nitro: {
     preset: "cloudflare_module",
 
@@ -10,7 +13,5 @@ export default defineNuxtConfig({
       deployConfig: true,
       nodeCompat: true
     }
-  },
-
-  modules: ["nitro-cloudflare-dev"]
+  }
 })
